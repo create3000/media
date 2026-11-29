@@ -33,7 +33,7 @@ function config ()
    const modified = Object .values (tree)
       .sort ((a, b) => a .name .localeCompare (b .name));
 
-   fs .writeFileSync (filePath, JSON .stringify (modified, null, 2));
+   fs .writeFileSync (filePath, JSON .stringify (modified, null, 2) + "\n");
 }
 
 function image ()
@@ -57,8 +57,7 @@ function image ()
 
       process .chdir (folder);
 
-      systemSync (`npx --yes x3d-image -s 1000x562 -a -i '${file
-      }' -o screenshots/screenshot.png`);
+      systemSync (`npx --yes x3d-image -s 1000x562 -a -i '${file}' -o screenshots/screenshot.png`);
       systemSync (`magick screenshots/screenshot.png screenshots/screenshot.avif`);
       systemSync (`magick screenshots/screenshot.png -resize 110x62 -quality 99 -define heic:lossless=true -define heic:chroma=444 screenshots/screenshot-small.avif`);
       systemSync (`rm screenshots/screenshot.png`);
