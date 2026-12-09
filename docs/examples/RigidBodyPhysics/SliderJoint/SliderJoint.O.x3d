@@ -56,6 +56,7 @@
               name='nodes'
               reference='http://titania.create3000.de'>
             <CollidableShape DEF='Box_1' containerField='value'
+                convexHull='false'
                 translation='0 1 0'>
               <Shape containerField='shape'>
                 <Appearance DEF='_1'>
@@ -180,7 +181,8 @@
                 <RigidBodyCollection DEF='_2' containerField='value'>
                   <RigidBody DEF='Ground_12'
                       fixed='true'>
-                    <CollidableShape DEF='Ground' containerField='geometry'>
+                    <CollidableShape DEF='Ground' containerField='geometry'
+                        convexHull='false'>
                       <Shape containerField='shape'>
                         <Appearance USE='_1'/>
                         <IndexedFaceSet

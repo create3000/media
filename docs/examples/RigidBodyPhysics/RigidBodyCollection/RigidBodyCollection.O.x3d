@@ -1,59 +1,58 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE X3D PUBLIC "ISO//Web3D//DTD X3D 3.3//EN" "http://www.web3d.org/specifications/x3d-3.3.dtd">
-<X3D profile='Immersive' version='3.3' xmlns:xsd='http://www.w3.org/2001/XMLSchema-instance' xsd:noNamespaceSchemaLocation='http://www.web3d.org/specifications/x3d-3.3.xsd'>
+<!DOCTYPE X3D PUBLIC "ISO//Web3D//DTD X3D 4.1//EN" "https://www.web3d.org/specifications/x3d-4.1.dtd">
+<X3D profile='Interchange' version='4.1' xmlns:xsd='http://www.w3.org/2001/XMLSchema-instance' xsd:noNamespaceSchemaLocation='https://www.web3d.org/specifications/x3d-4.1.xsd'>
   <head>
-    <component name='EnvironmentalEffects' level='3'/>
-    <component name='Grouping' level='3'/>
+    <component name='Geometry2D' level='1'/>
     <component name='RigidBodyPhysics' level='1'/>
-    <component name='Shape' level='4'/>
-    <component name='Time' level='2'/>
+    <component name='Scripting' level='1'/>
     <meta name='comment' content='Rise and Shine'/>
     <meta name='created' content='Tue, 22 May 2018 15:11:49 GMT'/>
     <meta name='creator' content='Holger Seelig'/>
-    <meta name='generator' content='Sunrize X3D Editor V1.1.2, https://create3000.github.io/sunrize/'/>
-    <meta name='modified' content='Mon, 07 Jan 2019 03:47:19 GMT'/>
+    <meta name='generator' content='Sunrize X3D Editor V2.8.1, https://create3000.github.io/sunrize/'/>
+    <meta name='modified' content='Wed, 09 Dec 2026 16:48:31 GMT'/>
   </head>
   <Scene>
     <WorldInfo>
-      <MetadataSet DEF='Titania'
+      <MetadataSet DEF='Titania' containerField='metadata'
           name='Titania'
           reference='http://titania.create3000.de'>
-        <MetadataSet DEF='AngleGrid' containerField='value'
+        <MetadataSet DEF='AngleGrid'
             name='AngleGrid'
             reference='http://titania.create3000.de'>
-          <MetadataBoolean DEF='enabled' containerField='value'
+          <MetadataBoolean DEF='enabled'
               name='enabled'
               reference='http://titania.create3000.de'
               value='false'/>
         </MetadataSet>
-        <MetadataSet DEF='Grid' containerField='value'
+        <MetadataSet DEF='Grid'
             name='Grid'
             reference='http://titania.create3000.de'>
-          <MetadataBoolean DEF='enabled_1' containerField='value'
+          <MetadataBoolean DEF='enabled_1'
               name='enabled'
               reference='http://titania.create3000.de'
               value='false'/>
         </MetadataSet>
-        <MetadataSet DEF='Selection' containerField='value'
+        <MetadataSet DEF='Selection'
             name='Selection'
             reference='http://titania.create3000.de'>
-          <MetadataBoolean DEF='selectGeometry' containerField='value'
+          <MetadataBoolean DEF='selectGeometry'
               name='selectGeometry'
               reference='http://titania.create3000.de'
               value='false'/>
-          <MetadataSet DEF='nodes' containerField='value'
+          <MetadataSet DEF='nodes'
               name='nodes'
               reference='http://titania.create3000.de'>
             <Script DEF='WallScript' containerField='value'
                 directOutput='true'>
-              <field accessType='inputOutput' type='SFTime' name='resetTime' value='1546832835.60797'/>
+              <field accessType='inputOutput' type='SFTime' name='resetTime' value='1796834904.045'/>
               <field accessType='initializeOnly' type='SFNode' name='collection'>
-                <RigidBodyCollection DEF='_2' containerField='collection'>
+                <RigidBodyCollection DEF='_2'>
                   <RigidBody DEF='Plane_3'
                       fixed='true'
-                      orientation='-0.999999973705305 -3.93424232569066e-06 3.04930861598693e-07 1.57061815621151'>
+                      orientation='-0.999999999992215 -3.93424145428123e-6 3.04930602720669e-7 1.5706182142258'>
                     <CollidableShape DEF='Plane' containerField='geometry'
-                        rotation='-0.999999973705305 -3.93424232569066e-06 3.04930861598693e-07 1.57061815621151'>
+                        rotation='-0.999999999992215 -3.93424145428123e-6 3.04930602720669e-7 1.5706182142258'
+                        convexHull='false'>
                       <Shape containerField='shape'
                           castShadow='false'>
                         <Appearance>
@@ -68,16 +67,17 @@
                     </CollidableShape>
                   </RigidBody>
                   <RigidBody DEF='Hammer'
-                      position='0.723878 2.85023 -0.00707026'
-                      orientation='-0.00953207441006215 0.0134555867981311 0.999864025749859 4.17652792184207'
-                      linearVelocity='1.53712 -0.91138 -0.137252'
-                      angularVelocity='0.0424391 -0.0360673 0.714761'
+                      position='2.445168 2.539942 -0.0001858114'
+                      orientation='0.000292774878966073 -0.000169505718725845 -0.999999942775339 1.39177249763076'
+                      linearVelocity='-0.863838 -0.1564557 0.006939964'
+                      angularVelocity='-0.0009683099 -0.01022835 -0.3511542'
                       mass='10'>
                     <CollidableOffset DEF='Hammer_4' containerField='geometry'
-                        translation='0.723878 2.85023 -0.00707026'
-                        rotation='-0.00953207441006215 0.0134555867981311 0.999864025749859 4.17652792184207'>
+                        translation='2.445168 2.539942 -0.0001858114'
+                        rotation='0.000292774878966073 -0.000169505718725845 -0.999999942775339 1.39177249763076'>
                       <CollidableShape containerField='collidable'
-                          translation='6 0 0'>
+                          translation='6 0 0'
+                          convexHull='false'>
                         <Shape containerField='shape'>
                           <Appearance>
                             <Material
@@ -90,7 +90,7 @@
                             <TextureCoordinate
                                 point='0.5 1, 0.345491 0.975528, 0.206107 0.904508, 0.0954915 0.793893, 0.0244717 0.654508, 0 0.5, 0.0244717 0.345491, 0.0954915 0.206107, 0.206107 0.0954915, 0.345491 0.0244717, 0.5 -0, 0.654508 0.0244717, 0.793893 0.0954915, 0.904508 0.206107, 0.975528 0.345491, 1 0.5, 0.975528 0.654508, 0.904508 0.793893, 0.793893 0.904508, 0.654508 0.975528, 0.654508 0.0244717, 0.793893 0.0954915, 0.904508 0.206107, 0.975528 0.345491, 1 0.5, 0.975528 0.654508, 0.904508 0.793893, 0.793893 0.904508, 0.654508 0.975528, 0.5 1, 0.345491 0.975528, 0.206107 0.904508, 0.0954915 0.793893, 0.0244717 0.654508, 0 0.5, 0.0244717 0.345491, 0.0954915 0.206107, 0.206107 0.0954915, 0.345491 0.0244717, 0.5 0, 0 1, 0 0, 0.05 0, 0.05 1, 0.1 0, 0.1 1, 0.15 0, 0.15 1, 0.2 0, 0.2 1, 0.25 0, 0.25 1, 0.3 0, 0.3 1, 0.35 0, 0.35 1, 0.4 0, 0.4 1, 0.45 0, 0.45 1, 0.5 0, 0.5 1, 0.55 0, 0.55 1, 0.6 0, 0.6 1, 0.65 0, 0.65 1, 0.7 0, 0.7 1, 0.75 0, 0.75 1, 0.8 0, 0.8 1, 0.85 0, 0.85 1, 0.9 0, 0.9 1, 0.95 0, 0.95 1, 1 0, 1 1, 0.5 1, 0.345491 0.975528, 0.206107 0.904508, 0.0954915 0.793893, 0.0244717 0.654508, 0 0.5, 0.0244717 0.345491, 0.0954915 0.206107, 0.206107 0.0954915, 0.345491 0.0244717, 0.5 -0, 0.654508 0.0244717, 0.793893 0.0954915, 0.904508 0.206107, 0.975528 0.345491, 1 0.5, 0.975528 0.654508, 0.904508 0.793893, 0.793893 0.904508, 0.654508 0.975528, 0.654508 0.0244717, 0.793893 0.0954915, 0.904508 0.206107, 0.975528 0.345491, 1 0.5, 0.975528 0.654508, 0.904508 0.793893, 0.793893 0.904508, 0.654508 0.975528, 0.5 1, 0.345491 0.975528, 0.206107 0.904508, 0.0954915 0.793893, 0.0244717 0.654508, 0 0.5, 0.0244717 0.345491, 0.0954915 0.206107, 0.206107 0.0954915, 0.345491 0.0244717, 0.5 0, 0 1, 0 0, 0.05 0, 0.05 1, 0.1 0, 0.1 1, 0.15 0, 0.15 1, 0.2 0, 0.2 1, 0.25 0, 0.25 1, 0.3 0, 0.3 1, 0.35 0, 0.35 1, 0.4 0, 0.4 1, 0.45 0, 0.45 1, 0.5 0, 0.5 1, 0.55 0, 0.55 1, 0.6 0, 0.6 1, 0.65 0, 0.65 1, 0.7 0, 0.7 1, 0.75 0, 0.75 1, 0.8 0, 0.8 1, 0.85 0, 0.85 1, 0.9 0, 0.9 1, 0.95 0, 0.95 1, 1 0, 1 1'/>
                             <Coordinate
-                                point='-8.5 1.27228e-06 -0.248131, -8.5 -0.0766733 -0.235988, -8.5 -0.145843 -0.200744, -8.5 -0.200736 -0.145852, -8.5 -0.235979 -0.0766827, -8.5 -0.248124 -8.24034e-06, -8.5 -0.23598 0.0766663, -8.5 -0.200737 0.145836, -8.5 -0.145844 0.200729, -8.5 -0.076675 0.235972, -8.5 -5.56997e-07 0.248117, -8.5 0.076674 0.235973, -8.5 0.145843 0.20073, -8.5 0.200736 0.145837, -8.5 0.23598 0.0766681, -8.5 0.248124 -6.4075e-06, -8.5 0.235981 -0.076681, -8.5 0.200737 -0.14585, -8.5 0.145845 -0.200743, -8.5 0.0766758 -0.235987, -4.5 0.076675 -0.235972, -4.5 0.145844 -0.200729, -4.5 0.200737 -0.145836, -4.5 0.23598 -0.0766663, -4.5 0.248124 8.28505e-06, -4.5 0.235979 0.0766828, -4.5 0.200736 0.145852, -4.5 0.145843 0.200744, -4.5 0.0766733 0.235988, -4.5 -1.27228e-06 0.248131, -4.5 -0.0766758 0.235987, -4.5 -0.145845 0.200743, -4.5 -0.200737 0.14585, -4.5 -0.235981 0.076681, -4.5 -0.248124 6.4522e-06, -4.5 -0.23598 -0.076668, -4.5 -0.200736 -0.145837, -4.5 -0.145843 -0.20073, -4.5 -0.076674 -0.235973, -4.5 5.56997e-07 -0.248117, -4.5 1 -1, -4.80902 1 -0.951056, -5.08778 1 -0.809017, -5.30902 1 -0.587785, -5.45106 1 -0.309017, -5.5 1 2.98023e-08, -5.45106 1 0.309017, -5.30902 1 0.587785, -5.08778 1 0.809017, -4.80902 1 0.951057, -4.5 1 1, -4.19098 1 0.951057, -3.91221 1 0.809017, -3.69098 1 0.587785, -3.54894 1 0.309017, -3.5 1 2.98023e-08, -3.54894 1 -0.309017, -3.69098 1 -0.587785, -3.91221 1 -0.809017, -4.19098 1 -0.951056, -4.19098 -1 -0.951056, -3.91221 -1 -0.809017, -3.69098 -1 -0.587785, -3.54894 -1 -0.309017, -3.5 -1 2.98023e-08, -3.54894 -1 0.309017, -3.69098 -1 0.587785, -3.91221 -1 0.809017, -4.19098 -1 0.951057, -4.5 -1 1, -4.80902 -1 0.951057, -5.08778 -1 0.809017, -5.30902 -1 0.587785, -5.45106 -1 0.309017, -5.5 -1 2.98023e-08, -5.45106 -1 -0.309017, -5.30902 -1 -0.587785, -5.08778 -1 -0.809017, -4.80902 -1 -0.951056, -4.5 -1 -1'/>
+                                point='-8.5 1.27228e-6 -0.248131, -8.5 -0.0766733 -0.235988, -8.5 -0.145843 -0.200744, -8.5 -0.200736 -0.145852, -8.5 -0.235979 -0.0766827, -8.5 -0.248124 -8.24034e-6, -8.5 -0.23598 0.0766663, -8.5 -0.200737 0.145836, -8.5 -0.145844 0.200729, -8.5 -0.076675 0.235972, -8.5 -5.56997e-7 0.248117, -8.5 0.076674 0.235973, -8.5 0.145843 0.20073, -8.5 0.200736 0.145837, -8.5 0.23598 0.0766681, -8.5 0.248124 -6.4075e-6, -8.5 0.235981 -0.076681, -8.5 0.200737 -0.14585, -8.5 0.145845 -0.200743, -8.5 0.0766758 -0.235987, -4.5 0.076675 -0.235972, -4.5 0.145844 -0.200729, -4.5 0.200737 -0.145836, -4.5 0.23598 -0.0766663, -4.5 0.248124 8.28505e-6, -4.5 0.235979 0.0766828, -4.5 0.200736 0.145852, -4.5 0.145843 0.200744, -4.5 0.0766733 0.235988, -4.5 -1.27228e-6 0.248131, -4.5 -0.0766758 0.235987, -4.5 -0.145845 0.200743, -4.5 -0.200737 0.14585, -4.5 -0.235981 0.076681, -4.5 -0.248124 6.4522e-6, -4.5 -0.23598 -0.076668, -4.5 -0.200736 -0.145837, -4.5 -0.145843 -0.20073, -4.5 -0.076674 -0.235973, -4.5 5.56997e-7 -0.248117, -4.5 1 -1, -4.80902 1 -0.951056, -5.08778 1 -0.809017, -5.30902 1 -0.587785, -5.45106 1 -0.309017, -5.5 1 2.98023e-8, -5.45106 1 0.309017, -5.30902 1 0.587785, -5.08778 1 0.809017, -4.80902 1 0.951057, -4.5 1 1, -4.19098 1 0.951057, -3.91221 1 0.809017, -3.69098 1 0.587785, -3.54894 1 0.309017, -3.5 1 2.98023e-8, -3.54894 1 -0.309017, -3.69098 1 -0.587785, -3.91221 1 -0.809017, -4.19098 1 -0.951056, -4.19098 -1 -0.951056, -3.91221 -1 -0.809017, -3.69098 -1 -0.587785, -3.54894 -1 -0.309017, -3.5 -1 2.98023e-8, -3.54894 -1 0.309017, -3.69098 -1 0.587785, -3.91221 -1 0.809017, -4.19098 -1 0.951057, -4.5 -1 1, -4.80902 -1 0.951057, -5.08778 -1 0.809017, -5.30902 -1 0.587785, -5.45106 -1 0.309017, -5.5 -1 2.98023e-8, -5.45106 -1 -0.309017, -5.30902 -1 -0.587785, -5.08778 -1 -0.809017, -4.80902 -1 -0.951056, -4.5 -1 -1'/>
                           </IndexedFaceSet>
                         </Shape>
                       </CollidableShape>
@@ -111,13 +111,13 @@
                     </CollidableShape>
                   </RigidBody>
                   <RigidBody
-                      position='1.18836 0.25052 -2.89217'
-                      orientation='-0.484637740103616 -0.484769758674383 0.728096537610716 1.88281406705907'
-                      linearVelocity='5.19867e-06 2.45869e-07 0.000269252'
-                      angularVelocity='1.51539e-05 -1.32572e-08 -2.07557e-05'>
-                    <CollidableShape DEF='_6' containerField='geometry'
-                        translation='1.18836 0.25052 -2.89217'
-                        rotation='-0.484637740103616 -0.484769758674383 0.728096537610716 1.88281406705907'>
+                      position='1.994227 0.5003777 -2.006827'
+                      orientation='0.0386504669134103 -0.999117623400405 0.0164352085921877 0.00452351844516154'
+                      linearVelocity='-0.0003500758 0.0009447075 0.003564112'
+                      angularVelocity='0.000435988 0.0001444074 0.001507956'>
+                    <CollidableShape DEF='_1' containerField='geometry'
+                        translation='1.994227 0.5003777 -2.006827'
+                        rotation='0.0386504669134103 -0.999117623400405 0.0164352085921877 0.00452351844516154'>
                       <Shape DEF='_7' containerField='shape'>
                         <Appearance>
                           <Material
@@ -130,13 +130,13 @@
                     </CollidableShape>
                   </RigidBody>
                   <RigidBody
-                      position='-7.26809 -1.69298 -0.160353'
-                      orientation='0.0375256225063021 0.0668001991337739 0.997060486299495 0.755388973661587'
-                      linearVelocity='-3.33162 -6.79603 -0.0594135'
-                      angularVelocity='0.0726062 0.038625 1.14818'>
-                    <CollidableShape DEF='_9' containerField='geometry'
-                        translation='-7.26809 -1.69298 -0.160353'
-                        rotation='0.0375256225063021 0.0668001991337739 0.997060486299495 0.755388973661587'>
+                      position='1.46173 0.5000139 0.0008503544'
+                      orientation='0.40462905130487 -0.910105211393112 0.0893523073418032 0.000438229090259607'
+                      linearVelocity='-1.394677 -0.000622917 0.002623735'
+                      angularVelocity='0.0002377498 -0.01074614 -0.001930926'>
+                    <CollidableShape DEF='_3' containerField='geometry'
+                        translation='1.46173 0.5000139 0.0008503544'
+                        rotation='0.40462905130487 -0.910105211393112 0.0893523073418032 0.000438229090259607'>
                       <Shape DEF='_10' containerField='shape'>
                         <Appearance>
                           <Material
@@ -148,112 +148,112 @@
                     </CollidableShape>
                   </RigidBody>
                   <RigidBody
-                      position='1.96289 0.49965 2.01313'
-                      orientation='0.00304611642399661 0.999990110106449 0.000163836946257712 0.0584654783899535'
-                      linearVelocity='3.34936e-05 1.88127e-07 0.000310213'
-                      angularVelocity='-4.62962e-06 7.65555e-06 -5.46069e-05'>
+                      position='1.998157 0.4996565 2.000099'
+                      orientation='0.0570779532379631 0.998324881318887 0.00946248758269375 0.00310863962207881'
+                      linearVelocity='-0.006924998 0.002266912 0.004957891'
+                      angularVelocity='0.000135992 -0.006297805 0.00961011'>
+                    <CollidableShape DEF='_4' containerField='geometry'
+                        translation='1.998157 0.4996565 2.000099'
+                        rotation='0.0570779532379631 0.998324881318887 0.00946248758269375 0.00310863962207881'>
+                      <Shape USE='_7' containerField='shape'/>
+                    </CollidableShape>
+                  </RigidBody>
+                  <RigidBody
+                      position='1.423946 1.500204 -1.080446'
+                      orientation='0.000339206399558975 -0.999999942374556 -1.37806044604812e-5 0.540401803537521'
+                      linearVelocity='-1.143954 -0.000187315 -0.3041479'
+                      angularVelocity='0.0009550937 -1.118567 -0.0006328962'>
                     <CollidableShape DEF='_11' containerField='geometry'
-                        translation='1.96289 0.49965 2.01313'
-                        rotation='0.00304611642399661 0.999990110106449 0.000163836946257712 0.0584654783899535'>
-                      <Shape USE='_7' containerField='shape'/>
+                        translation='1.423946 1.500204 -1.080446'
+                        rotation='0.000339206399558975 -0.999999942374556 -1.37806044604812e-5 0.540401803537521'>
+                      <Shape USE='_10' containerField='shape'/>
                     </CollidableShape>
                   </RigidBody>
                   <RigidBody
-                      position='-1.23103 0.500491 -2.78677'
-                      orientation='-1.3841600168531e-05 1.00000001967744 8.88644842356769e-05 3.39947121035907'
-                      linearVelocity='1.86763e-06 1.10809e-05 0.000135374'
-                      angularVelocity='-1.02186e-06 8.15698e-07 -2.82525e-06'>
+                      position='1.45446 1.49982 1.094156'
+                      orientation='0.000317220618460547 0.999999940351272 0.000136632839324306 0.508697959859229'
+                      linearVelocity='-1.05099 -0.0001986157 0.2487935'
+                      angularVelocity='-0.0005883953 1.001527 -0.002706799'>
                     <CollidableShape DEF='_12' containerField='geometry'
-                        translation='-1.23103 0.500491 -2.78677'
-                        rotation='-1.3841600168531e-05 1.00000001967744 8.88644842356769e-05 3.39947121035907'>
-                      <Shape USE='_10' containerField='shape'/>
+                        translation='1.45446 1.49982 1.094156'
+                        rotation='0.000317220618460547 0.999999940351272 0.000136632839324306 0.508697959859229'>
+                      <Shape USE='_7' containerField='shape'/>
                     </CollidableShape>
                   </RigidBody>
                   <RigidBody
-                      position='-3.1428 0.249532 2.54995'
-                      orientation='0.676705470404546 0.676760022395538 -0.289940760083515 3.70621792093844'
-                      linearVelocity='-1.40558e-05 7.18981e-07 -8.64801e-07'
-                      angularVelocity='3.61327e-05 -1.14861e-05 4.11386e-05'>
+                      position='1.939457 0.9993339 3.785714'
+                      orientation='0.998035709032235 -0.0442994891937584 0.0442976156660413 1.57293999207947'
+                      linearVelocity='0.0009754292 -3.077649e-5 -0.0001181838'
+                      angularVelocity='-0.0001906357 -0.0005763034 -0.0004680246'>
                     <CollidableShape DEF='_13' containerField='geometry'
-                        translation='-3.1428 0.249532 2.54995'
-                        rotation='0.676705470404546 0.676760022395538 -0.289940760083515 3.70621792093844'>
-                      <Shape USE='_7' containerField='shape'/>
+                        translation='1.939457 0.9993339 3.785714'
+                        rotation='0.998035709032235 -0.0442994891937584 0.0442976156660413 1.57293999207947'>
+                      <Shape USE='_10' containerField='shape'/>
                     </CollidableShape>
                   </RigidBody>
                   <RigidBody
-                      position='2.14246 0.612381 4.09301'
-                      orientation='0.747284972737383 0.532399982496141 0.397637511468094 1.97780393017968'
-                      linearVelocity='-0.373352 -2.19491 1.35785'
-                      angularVelocity='0.519985 0.794713 2.65692'>
+                      position='1.976329 2.496358 -1.991459'
+                      orientation='-0.292289903977267 -0.950608051597045 -0.104455465495241 0.397141187855691'
+                      linearVelocity='0.007307973 -0.03077931 0.07970096'
+                      angularVelocity='-0.4206981 -1.013958 -0.249728'>
                     <CollidableShape DEF='_14' containerField='geometry'
-                        translation='2.14246 0.612381 4.09301'
-                        rotation='0.747284972737383 0.532399982496141 0.397637511468094 1.97780393017968'>
-                      <Shape USE='_10' containerField='shape'/>
+                        translation='1.976329 2.496358 -1.991459'
+                        rotation='-0.292289903977267 -0.950608051597045 -0.104455465495241 0.397141187855691'>
+                      <Shape USE='_7' containerField='shape'/>
                     </CollidableShape>
                   </RigidBody>
                   <RigidBody
-                      position='1.67725 0.250328 -1.80017'
-                      orientation='0.486087986904447 -0.485955720950948 -0.726337065583507 1.88533472014881'
-                      linearVelocity='-6.47171e-07 2.84482e-05 -2.97747e-05'
-                      angularVelocity='-2.91976e-05 -1.43971e-10 2.58989e-06'>
+                      position='-0.846581 0.2500406 -0.2479115'
+                      orientation='0.146963816834216 0.146790306744977 0.978189267160111 1.59287817329981'
+                      linearVelocity='-0.002600836 -1.490861e-5 -0.002903807'
+                      angularVelocity='0.0001037927 0.002650991 0.0002534422'>
                     <CollidableShape DEF='_15' containerField='geometry'
-                        translation='1.67725 0.250328 -1.80017'
-                        rotation='0.486087986904447 -0.485955720950948 -0.726337065583507 1.88533472014881'>
-                      <Shape USE='_7' containerField='shape'/>
+                        translation='-0.846581 0.2500406 -0.2479115'
+                        rotation='0.146963816834216 0.146790306744977 0.978189267160111 1.59287817329981'>
+                      <Shape USE='_10' containerField='shape'/>
                     </CollidableShape>
                   </RigidBody>
                   <RigidBody
-                      position='0.295675 3.10556 0.00708848'
-                      orientation='0.198437237201839 0.0421609500579205 -0.979206670650371 0.536319166194763'
-                      linearVelocity='1.24825 -1.28808 0.0380261'
-                      angularVelocity='-0.0967773 -0.131833 0.866812'>
+                      position='1.848019 2.499532 2.815431'
+                      orientation='0.00185297940558491 -0.999998272209431 0.000148476889494659 0.0945515451493598'
+                      linearVelocity='-0.1637182 -0.000499513 -0.03220174'
+                      angularVelocity='0.0001280043 0.1657467 -0.00415384'>
                     <CollidableShape DEF='_16' containerField='geometry'
-                        translation='0.295675 3.10556 0.00708848'
-                        rotation='0.198437237201839 0.0421609500579205 -0.979206670650371 0.536319166194763'>
-                      <Shape USE='_10' containerField='shape'/>
+                        translation='1.848019 2.499532 2.815431'
+                        rotation='0.00185297940558491 -0.999998272209431 0.000148476889494659 0.0945515451493598'>
+                      <Shape USE='_7' containerField='shape'/>
                     </CollidableShape>
                   </RigidBody>
                   <RigidBody
-                      position='0.912934 1.13055 1.66514'
-                      orientation='-0.949612710887774 0.0407060946760836 0.310770744077977 1.96546552081793'
-                      linearVelocity='-0.445143 -0.0259575 0.422055'
-                      angularVelocity='0.37291 0.25903 0.406881'>
+                      position='0.1840362 0.5466545 -1.066792'
+                      orientation='-0.584721804028488 0.74734342529531 -0.315560163140953 2.76723290702434'
+                      linearVelocity='0.002018285 -0.0007333327 -0.001638755'
+                      angularVelocity='-7.908462e-5 0.001284627 0.0009206056'>
                     <CollidableShape DEF='_17' containerField='geometry'
-                        translation='0.912934 1.13055 1.66514'
-                        rotation='-0.949612710887774 0.0407060946760836 0.310770744077977 1.96546552081793'>
-                      <Shape USE='_7' containerField='shape'/>
-                    </CollidableShape>
-                  </RigidBody>
-                  <RigidBody
-                      position='1.56099 0.249944 0.208386'
-                      orientation='0.614195050553222 0.614175161209181 0.495533361455436 2.22156827868711'
-                      linearVelocity='3.68266 -0.0048271 0.354715'
-                      angularVelocity='0.0292728 -0.743349 -0.0113089'>
-                    <CollidableShape DEF='_18' containerField='geometry'
-                        translation='1.56099 0.249944 0.208386'
-                        rotation='0.614195050553222 0.614175161209181 0.495533361455436 2.22156827868711'>
+                        translation='0.1840362 0.5466545 -1.066792'
+                        rotation='-0.584721804028488 0.74734342529531 -0.315560163140953 2.76723290702434'>
                       <Shape USE='_10' containerField='shape'/>
                     </CollidableShape>
                   </RigidBody>
                   <RigidBody
-                      position='1.83954 1.55017 0.276396'
-                      orientation='0.654924122560582 0.60919004699748 -0.447170877963668 2.12366873278085'
-                      linearVelocity='2.63181 0.20057 -0.0925166'
-                      angularVelocity='-0.22028 0.191906 0.432894'>
-                    <CollidableShape DEF='_19' containerField='geometry'
-                        translation='1.83954 1.55017 0.276396'
-                        rotation='0.654924122560582 0.60919004699748 -0.447170877963668 2.12366873278085'>
+                      position='0.3947652 0.5241473 1.192068'
+                      orientation='-0.654535383717312 0.705368587228857 0.272100326373925 3.28024574963713'
+                      linearVelocity='0.0005242142 -0.001187439 0.002767783'
+                      angularVelocity='-0.0008997708 0.003654185 0.0009260788'>
+                    <CollidableShape DEF='_18' containerField='geometry'
+                        translation='0.3947652 0.5241473 1.192068'
+                        rotation='-0.654535383717312 0.705368587228857 0.272100326373925 3.28024574963713'>
                       <Shape USE='_7' containerField='shape'/>
                     </CollidableShape>
                   </RigidBody>
                   <RigidBody
-                      position='3.16978 -0.126141 6.23556'
-                      orientation='0.899445884350227 0.432504061323446 0.0627482671619524 3.93929788479923'
-                      linearVelocity='0.522422 -5.55757 2.95862'
-                      angularVelocity='4.9267 0.475249 -1.31207'>
-                    <CollidableShape DEF='_20' containerField='geometry'
-                        translation='3.16978 -0.126141 6.23556'
-                        rotation='0.899445884350227 0.432504061323446 0.0627482671619524 3.93929788479923'>
+                      position='2.246485 -86.17905 14.0757'
+                      orientation='-0.982276864159066 -0.0808443948526643 -0.169104541508321 2.04878245777537'
+                      linearVelocity='0.06325153 -41.87375 2.241876'
+                      angularVelocity='6.751098 -0.2738034 -0.8891804'>
+                    <CollidableShape DEF='_19' containerField='geometry'
+                        translation='2.246485 -86.17905 14.0757'
+                        rotation='-0.982276864159066 -0.0808443948526643 -0.169104541508321 2.04878245777537'>
                       <Shape USE='_10' containerField='shape'/>
                     </CollidableShape>
                   </RigidBody>
@@ -265,9 +265,10 @@
                 </RigidBodyCollection>
               </field>
               <field accessType='initializeOnly' type='SFNode' name='group'>
-                <Group DEF='Wall' containerField='group'>
-                  <CollidableShape USE='_6'/>
-                  <CollidableShape USE='_9'/>
+                <Group DEF='Wall'>
+                  <CollidableShape USE='_1'/>
+                  <CollidableShape USE='_3'/>
+                  <CollidableShape USE='_4'/>
                   <CollidableShape USE='_11'/>
                   <CollidableShape USE='_12'/>
                   <CollidableShape USE='_13'/>
@@ -277,17 +278,16 @@
                   <CollidableShape USE='_17'/>
                   <CollidableShape USE='_18'/>
                   <CollidableShape USE='_19'/>
-                  <CollidableShape USE='_20'/>
                 </Group>
               </field>
               <field accessType='initializeOnly' type='SFNode' name='shape1'>
-                <Shape USE='_7' containerField='shape1'/>
+                <Shape USE='_7'/>
               </field>
               <field accessType='initializeOnly' type='SFNode' name='shape2'>
-                <Shape USE='_10' containerField='shape2'/>
+                <Shape USE='_10'/>
               </field>
               <field accessType='initializeOnly' type='SFNode' name='hammer'>
-                <RigidBody USE='Hammer' containerField='hammer'/>
+                <RigidBody USE='Hammer'/>
               </field>
 <![CDATA[ecmascript:
 
@@ -336,90 +336,90 @@ function eventsProcessed ()
             </Script>
           </MetadataSet>
         </MetadataSet>
-        <MetadataSet DEF='BrowserPanel' containerField='value'
+        <MetadataSet DEF='BrowserPanel'
             name='BrowserPanel'
             reference='http://titania.create3000.de'>
-          <MetadataInteger DEF='layerNumber' containerField='value'
+          <MetadataInteger DEF='layerNumber'
               name='layerNumber'
               reference='http://titania.create3000.de'
               value='-1, 0, 0, 0, 0, -1, -1, -1'/>
-          <MetadataString DEF='type_21' containerField='value'
+          <MetadataString DEF='type_21'
               name='type'
               reference='http://titania.create3000.de'
               value='"TOP_VIEW", "MAIN_VIEW", "PERSPECTIVE_VIEW", "FRONT_VIEW"'/>
-          <MetadataSet DEF='viewpoints' containerField='value'
+          <MetadataSet DEF='viewpoints'
               name='viewpoints'
               reference='http://titania.create3000.de'>
-            <MetadataSet DEF='PerspectiveViewpoint' containerField='value'
+            <MetadataSet DEF='PerspectiveViewpoint'
                 name='PerspectiveViewpoint'
                 reference='http://titania.create3000.de'>
-              <MetadataDouble DEF='position_22' containerField='value'
+              <MetadataDouble DEF='position_22'
                   name='position'
                   reference='http://titania.create3000.de'
                   value='5.87788534164429, 6.46984958648682, 13.8524446487427'/>
-              <MetadataDouble DEF='orientation_23' containerField='value'
+              <MetadataDouble DEF='orientation_23'
                   name='orientation'
                   reference='http://titania.create3000.de'
                   value='-0.704047462871212, 0.695566762376517, 0.143192350010952, 0.568941727555854'/>
-              <MetadataDouble DEF='centerOfRotation_24' containerField='value'
+              <MetadataDouble DEF='centerOfRotation_24'
                   name='centerOfRotation'
                   reference='http://titania.create3000.de'
                   value='0, 0, 0'/>
-              <MetadataDouble DEF='fieldOfViewScale' containerField='value'
+              <MetadataDouble DEF='fieldOfViewScale'
                   name='fieldOfViewScale'
                   reference='http://titania.create3000.de'
                   value='1'/>
             </MetadataSet>
-            <MetadataSet DEF='TopViewpoint' containerField='value'
+            <MetadataSet DEF='TopViewpoint'
                 name='TopViewpoint'
                 reference='http://titania.create3000.de'>
-              <MetadataDouble DEF='position_25' containerField='value'
+              <MetadataDouble DEF='position_25'
                   name='position'
                   reference='http://titania.create3000.de'
                   value='-0.0320612526145463, 10.8662109375, 0.0937320149966475'/>
-              <MetadataDouble DEF='orientation_26' containerField='value'
+              <MetadataDouble DEF='orientation_26'
                   name='orientation'
                   reference='http://titania.create3000.de'
                   value='1, 0, 0, 4.71238898038469'/>
-              <MetadataDouble DEF='centerOfRotation_27' containerField='value'
+              <MetadataDouble DEF='centerOfRotation_27'
                   name='centerOfRotation'
                   reference='http://titania.create3000.de'
                   value='-0.0320612526145463, 0, 0.0937320149966475'/>
-              <MetadataDouble DEF='fieldOfViewScale_28' containerField='value'
+              <MetadataDouble DEF='fieldOfViewScale_28'
                   name='fieldOfViewScale'
                   reference='http://titania.create3000.de'
                   value='1.21023944190259'/>
             </MetadataSet>
-            <MetadataSet DEF='FrontViewpoint' containerField='value'
+            <MetadataSet DEF='FrontViewpoint'
                 name='FrontViewpoint'
                 reference='http://titania.create3000.de'>
-              <MetadataDouble DEF='position_29' containerField='value'
+              <MetadataDouble DEF='position_29'
                   name='position'
                   reference='http://titania.create3000.de'
                   value='-0.00884759203065143, 0.0177734813359099, 10000'/>
-              <MetadataDouble DEF='orientation_30' containerField='value'
+              <MetadataDouble DEF='orientation_30'
                   name='orientation'
                   reference='http://titania.create3000.de'
                   value='0, 0, 1, 0'/>
-              <MetadataDouble DEF='centerOfRotation_31' containerField='value'
+              <MetadataDouble DEF='centerOfRotation_31'
                   name='centerOfRotation'
                   reference='http://titania.create3000.de'
                   value='-0.00884759203065143, 0.0177734813359099, 0'/>
-              <MetadataDouble DEF='fieldOfViewScale_32' containerField='value'
+              <MetadataDouble DEF='fieldOfViewScale_32'
                   name='fieldOfViewScale'
                   reference='http://titania.create3000.de'
                   value='1.212467484375'/>
             </MetadataSet>
           </MetadataSet>
         </MetadataSet>
-        <MetadataSet DEF='Page' containerField='value'
+        <MetadataSet DEF='Page'
             name='Page'
             reference='http://titania.create3000.de'>
-          <MetadataInteger DEF='activeView' containerField='value'
+          <MetadataInteger DEF='activeView'
               name='activeView'
               reference='http://titania.create3000.de'
               value='1'/>
-          <MetadataInteger DEF='multiView' containerField='value'
+          <MetadataInteger DEF='multiView'
               name='multiView'
               reference='http://titania.create3000.de'
               value='0'/>
@@ -445,7 +445,7 @@ function eventsProcessed ()
           translation='0 5 0'>
         <CollidableShape containerField='collidable'
             translation='4 0 0'
-            rotation='6.51596110397031e-09 -3.6796984659055e-06 0.99999999999323 1.57079614798775'/>
+            rotation='6.51596110397031e-9 -3.6796984659055e-6 0.99999999999323 1.57079614798775'/>
       </CollidableOffset>
     </Group>
     <RigidBodyCollection USE='_2'/>
@@ -457,12 +457,11 @@ function eventsProcessed ()
     <DirectionalLight
         ambientIntensity='0.58548'
         direction='-0.59228 -0.772373 0.229444'
-        shadows='true'
-        shadowIntensity='1'>
-      <MetadataSet DEF='DirectionalLight'
+        shadows='true'>
+      <MetadataSet DEF='DirectionalLight' containerField='metadata'
           name='DirectionalLight'
           reference='http://titania.create3000.de'>
-        <MetadataFloat DEF='location' containerField='value'
+        <MetadataFloat DEF='location'
             name='location'
             reference='http://titania.create3000.de'
             value='0, 0, 0'/>
