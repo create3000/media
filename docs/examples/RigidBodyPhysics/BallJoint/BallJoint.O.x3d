@@ -588,7 +588,7 @@
           </IS>
 <![CDATA[ecmascript:
 
-var
+const
 	height         = 10,
 	length         = 40,
 	numCollidables = 42,
@@ -597,47 +597,46 @@ var
 
 function initialize ()
 {
-	var scene = Browser .currentScene;
+	const scene = Browser .currentScene;
 
 	collidables .children .length = 0;
 	collection  .bodies .length   = 0;
 	collection  .joints .length   = 0;
 
-	var anchorPoints = [ ];
+	const anchorPoints = [ ];
 
-	for (var i = 0; i < numCollidables + 1; ++ i)
+	for (let i = 0; i < numCollidables + 1; ++ i)
 	{
-		var
+		const
 			x = i / numCollidables * length,
 			y = Math .sin (x / length * Math .PI) * -height;
 
 		anchorPoints .push (new SFVec3f (x, y, 0));
 	}
 
-	for (var i = 0; i < numCollidables; ++ i)
+	for (let i = 0; i < numCollidables; ++ i)
 	{
-		var
+		const
 			collidableShape = scene .createNode ("CollidableShape"),
 			rigidBody       = scene .createNode ("RigidBody"),
-			position        = anchorPoints [i] .add (anchorPoints [i + 1]) .divide (2);
+			position        = anchorPoints [i] .add (anchorPoints [i + 1]) .divide (2),
 			orientation     = new SFRotation (xAxis, anchorPoints [i + 1] .subtract (anchorPoints [i]));
 
-    collidableShape .convexHull   = false;
-		collidableShape .shape        = Math .floor (i / 3) % 2 ? shape1 : shape2;
-		rigidBody .position           = position;
-		rigidBody .orientation        = orientation;
+		collidableShape .shape = Math .floor (i / 3) % 2 ? shape1 : shape2;
+		rigidBody .position    = position;
+		rigidBody .orientation = orientation;
 
 		collidables .children .push (collidableShape);
 		rigidBody .geometry .push (collidableShape);
-		collection  .bodies .push (rigidBody);
+		collection .bodies .push (rigidBody);
 	}
 
-	collection  .bodies [0] .fixed                               = true;
-	collection  .bodies [collection  .bodies .length - 1] .fixed = true;
+	collection .bodies .at (0)  .fixed = true;
+	collection .bodies .at (-1) .fixed = true;
 
-	for (var i = 0; i < numCollidables - 1; ++ i)
+	for (let i = 0; i < numCollidables - 1; ++ i)
 	{
-		var joint = scene .createNode ("BallJoint");
+		const joint = scene .createNode ("BallJoint");
 
 		joint .anchorPoint = anchorPoints [i + 1];
 		joint .body1       = collection .bodies [i];
@@ -649,9 +648,9 @@ function initialize ()
 
 function set_time (value, time)
 {
-	var force = new SFVec3f (0, 0, (Math .random () * wind * 2) - wind);
+	const force = new SFVec3f (0, 0, (Math .random () * wind * 2) - wind);
 
-	for (var i = 0; i < collection .bodies .length; ++ i)
+	for (let i = 0; i < collection .bodies .length; ++ i)
 		collection .bodies [i] .forces [0] = force;
 }
 ]]>
