@@ -1,14 +1,16 @@
-#X3D V4.0 utf8 X_ITE V9.0.3
+#X3D V4.1 utf8 X_ITE V16.9.3
 
 PROFILE Interchange
+
+COMPONENT Networking : 3
 
 META "comment" "Rise and Shine"
 META "created" "Mon, 05 Feb 2018 07:19:25 GMT"
 META "created" "Sat, 10 Feb 2018 02:42:59 GMT"
 META "creator" "Holger Seelig"
+META "generator" "x3d-tidy V3.2.9, https://www.npmjs.com/package/x3d-tidy"
 META "generator" "Sunrize X3D Editor V1.1.2, https://create3000.github.io/sunrize/"
-META "generator" "x3d-tidy V1.0.102, https://www.npmjs.com/package/x3d-tidy"
-META "modified" "Wed, 15 Nov 2023 02:08:00 GMT"
+META "modified" "Wed, 30 Dec 2026 13:56:41 GMT"
 
 WorldInfo {
   title "Star Flag of the United States"
@@ -29,7 +31,7 @@ Viewpoint {
 
 DEF StarFlag Inline {
   global TRUE
-  url "assets/star-flag.gltf"
+  url "assets/star-flag.x3d"
 }
 
 DEF _1 LoadSensor {
@@ -37,5 +39,6 @@ DEF _1 LoadSensor {
 }
 
 IMPORT StarFlag.Timer1
+
 ROUTE _1.loadTime TO Timer1.set_startTime
 ROUTE _1.isLoaded TO Timer1.set_loop
