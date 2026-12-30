@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE X3D PUBLIC "ISO//Web3D//DTD X3D 4.0//EN" "http://www.web3d.org/specifications/x3d-4.0.dtd">
-<X3D profile='Interchange' version='4.0' xmlns:xsd='http://www.w3.org/2001/XMLSchema-instance' xsd:noNamespaceSchemaLocation='http://www.web3d.org/specifications/x3d-4.0.xsd'>
+<!DOCTYPE X3D PUBLIC "ISO//Web3D//DTD X3D 4.1//EN" "https://www.web3d.org/specifications/x3d-4.1.dtd">
+<X3D profile='Interchange' version='4.1' xmlns:xsd='http://www.w3.org/2001/XMLSchema-instance' xsd:noNamespaceSchemaLocation='https://www.web3d.org/specifications/x3d-4.1.xsd'>
   <head>
-    <component name='Geometry2D' level='2'/>
+    <component name='Core' level='2'/>
+    <component name='Geometry2D' level='1'/>
     <component name='Scripting' level='1'/>
     <meta name='comment' content='Rise and Shine'/>
     <meta name='created' content='Tue, 05 Aug 2014 20:06:52 GMT'/>
     <meta name='creator' content='Holger Seelig'/>
-    <meta name='generator' content='Sunrize X3D Editor V1.7.1, https://create3000.github.io/sunrize/'/>
+    <meta name='generator' content='Sunrize X3D Editor V2.9.0, https://create3000.github.io/sunrize/'/>
     <meta name='identifier' content='file:///home/holger/Projekte/Titania/libtitania-x3d/share/titania/tools/library/Grid.x3dv'/>
-    <meta name='modified' content='Sat, 29 Jun 2024 10:50:23 GMT'/>
+    <meta name='modified' content='Wed, 30 Dec 2026 02:30:57 GMT'/>
   </head>
   <Scene>
-    <ExternProtoDeclare name='ToolShader' url='"ToolShader.x3d"'/>
     <ProtoDeclare name='Grid'>
       <ProtoInterface>
         <field accessType='inputOutput' type='SFVec3f' name='translation'/>
@@ -52,7 +52,6 @@
                       <connect nodeField='transparency' protoField='transparency'/>
                     </IS>
                   </Material>
-                  <ProtoInstance name='ToolShader' DEF='_999' containerField='shaders'/>
                 </Appearance>
                 <Rectangle2D
                     size='1 1'>
@@ -73,7 +72,6 @@
                     <connect nodeField='transparency' protoField='majorLineTransparency'/>
                   </IS>
                 </Material>
-                <ProtoInstance name='ToolShader' USE='_999' containerField='shaders'/>
               </Appearance>
               <IndexedLineSet DEF='MajorGrid_2'>
                 <Coordinate/>
@@ -90,7 +88,6 @@
                     <connect nodeField='transparency' protoField='lineTransparency'/>
                   </IS>
                 </Material>
-                <ProtoInstance name='ToolShader' USE='_999' containerField='shaders'/>
               </Appearance>
               <IndexedLineSet DEF='MinorGrid_3'>
                 <Coordinate/>
@@ -105,7 +102,6 @@
                     pointSizeMinValue='6'
                     pointSizeMaxValue='6'/>
                 <Material USE='MajorMaterial'/>
-                <ProtoInstance name='ToolShader' USE='_999' containerField='shaders'/>
               </Appearance>
               <PointSet DEF='MajorPoints_4'>
                 <Coordinate/>
@@ -120,7 +116,6 @@
                     pointSizeMinValue='4'
                     pointSizeMaxValue='4'/>
                 <Material USE='MinorMaterial'/>
-                <ProtoInstance name='ToolShader' USE='_999' containerField='shaders'/>
               </Appearance>
               <PointSet DEF='MinorPoints_5'>
                 <Coordinate/>
@@ -267,5 +262,6 @@ function isMajor (i, dimension, majorLineEvery, majorLineOffset)
         </Script>
       </ProtoBody>
     </ProtoDeclare>
+    <ProtoInstance name='Grid'/>
   </Scene>
 </X3D>
